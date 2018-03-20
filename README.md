@@ -41,7 +41,10 @@
 ├── /components/	# 组件
 │ │ ├── Layout.js	# 国际化
 │ │ ├── MenuBar.js	# 底部导航
-├── /components/	# 组件
+├── /decorators/	# 装饰器
+│ │ ├── index.js        # 装饰器入口
+│ │ ├── ReduxIni.js     # redux 装饰器
+├── /pages/		# 组件
 │ │ ├── _document.js    # http模板
 │ │ ├── home.js		# home.js
 │ │ ├── http.js		# http.js
